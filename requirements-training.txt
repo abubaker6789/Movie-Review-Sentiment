@@ -1,0 +1,6 @@
+-r requirements.txt
+pandas
+matplotlib
+python-dotenv
+supabase
+requests
